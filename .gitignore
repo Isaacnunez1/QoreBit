@@ -1,0 +1,16 @@
+# Added by QoreBit so private or bulky files aren't saved to GitHub.
+.env
+.env.*
+*.key
+*.pem
+secrets*
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
